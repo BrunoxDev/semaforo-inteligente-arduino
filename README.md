@@ -3,7 +3,7 @@
 ![Capa do projeto](capa.svg)
 
 
-> Projeto de portfólio de **Bruno Henrique da Silva Magalhães** ([@BrunoxDev](https://github.com/BrunoxDev)), criado em **25/12/2026**.
+> Projeto que desenvolvi para o meu portfólio — sou o **Bruno Henrique da Silva Magalhães** ([@BrunoxDev](https://github.com/BrunoxDev)).
 > Skill: **Arduino / C++** · Nível: **Básico**
 
 ## O que é
@@ -12,10 +12,14 @@ Semáforo de veículos + pedestre controlado por Arduino: botão de travessia co
 ## Como rodar
 Abra `semaforo.ino` na Arduino IDE, monte o circuito conforme a tabela de pinos no código e envie para a placa (Uno/Nano).
 
-## O que este projeto demonstra
-- Máquina de estados
-- Temporização não bloqueante com `millis()`
-- Leitura de botão com debounce simples
 
 ## Autor
-Bruno Henrique da Silva Magalhães — professor de Robótica Educacional e desenvolvedor Front-end, Back-end e Mobile, Guarulhos/SP.
+Eu, Bruno Henrique da Silva Magalhães — professor de Robótica Educacional e desenvolvedor, de Guarulhos/SP.
+
+## Habilidades desenvolvidas
+
+Neste projeto, desenvolvi e pratiquei:
+
+- Máquina de estados finita
+- Temporização sem bloqueio com millis()
+- Botão de pedestre e saídas digitais (LEDs)
